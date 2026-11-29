@@ -1,0 +1,14 @@
+NOTE EXPLICATIVE SUR L'UTILISATION DE L'INTELLIGENCE ARTIFICIELLE
+Projet n°3 — Site web statique (M2 STAPS)
+Étudiant : Thibault Eché — Université Paris Nanterre
+
+1. Outil d'IA utilisé
+- Gemini (Google) : utilisé pour générer la structure initiale des cinq pages HTML (index.html, course.html, programme.html, infos-pratiques.html, inscription.html) ainsi que la feuille de style externe (style.css), en s'appuyant sur mon parcours personnel (CV et rapports de stage) et sur les consignes de l'énoncé.
+
+2. Démarche et personnalisation
+- L'événement imaginé (« Les Foulées de la Boucle » au Parc Pierre-Lagravère à Colombes) a été défini en cohérence avec mon territoire d'études (Nanterre / Colombes) et mes expériences de stage autour du sport-santé en entreprise (Mairie de Saint-Jean-de-la-Ruelle) et de l'événementiel inclusif / pickleball (TENNISPORT).
+
+3. Modifications manuelles effectuées (À COMPLÉTER PAR TES SOINS AVANT RENDU)
+- [Exemple] Remplacement des visuels du dossier images/ par des photographies libres de droit (Unsplash / Pexels).
+- [Exemple] Reformulation de certains paragraphes de présentation et ajustement des horaires/tarifs.
+- [Exemple] Vérification de la navigation entre les 5 pages et mise en ligne sur GitHub Pages.
